@@ -20,11 +20,14 @@ int main() {
     printf("N. Menor \n");
     printf("T. Igual \n");
 
-    printf("Escolher a comparação: ");
+    printf("Escolher a comparação:");
+    scanf("%c", &tipoComparacao);
+
+    printf("Digite seu número (Entre 1 e 100): ");
     scanf("%d", &numeroJogador);
 
     // Exibir número do computador
-    printf("O número do computador é: %d \n", numeroComputador);
+    printf("O número do computador é: %d\n", numeroComputador);
 
     switch (tipoComparacao)
     {
@@ -49,7 +52,7 @@ int main() {
         break;
     }
 
-    printf("O número do computador é: %d e o número do jogador é: %d", numeroJogador, numeroComputador);
+    printf("O número do computador é: %d e o número do jogador é: %d \n", numeroComputador, numeroJogador);
 
     if(resultado == 1){
         printf("Parabéns você ganhou! \n");
